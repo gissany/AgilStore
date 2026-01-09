@@ -22,4 +22,21 @@ Sistema simples de controle de inventário desenvolvido em **Node.js**, com inte
 
 ---
 
-## Estrutura do Projeto
+## Como Rodar a Aplicação
+
+1. Clone o repositório:
+`bash
+git clone https://github.com/gissany/AgilStore.git`
+
+2. Acesse a pasta do projeto:
+`cd AgilStor`
+
+3. Execute:
+`node index.js`
+
+
+
+
+
+
+
